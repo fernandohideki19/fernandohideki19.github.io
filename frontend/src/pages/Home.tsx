@@ -100,7 +100,7 @@ export default function Home() {
                                         src="/images/profile.JPG"
                                         alt="Fernando Hideki Watanabe"
                                         loading="lazy"
-                                        className="w-full aspect-[4/5]
+                                        className="w-full aspect-4/5
                                                 object-cover
                                                 rounded-2xl"
                                     />
